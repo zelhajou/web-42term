@@ -12,7 +12,7 @@
     "axios": "^1.8.4",
     "dotenv": "^16.4.7",
     "lucide-react": "^0.485.0",
-    "next": "15.2.4",
+    "next": "15.2.8",
     "puppeteer": "^24.4.0",
     "react": "^19.0.0",
     "react-dom": "^19.0.0"
